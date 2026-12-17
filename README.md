@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dheeraj--sankar.vercel.app-55e0a0?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b0f14)](https://dheeraj-sankar.vercel.app)
+[Portfolio](https://dheeraj-sankar.vercel.app)
 
 </div>
 
